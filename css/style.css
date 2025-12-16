@@ -1,0 +1,56 @@
+/* Estilo geral */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f9fa;
+    color: #212529;
+}
+
+/* Botão do menu */
+.menu-btn {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    z-index: 1050;
+}
+
+/* Sidebar */
+.offcanvas {
+    background-color: #ffffff;
+}
+
+/* Links do menu */
+.nav-link {
+    font-size: 1.05rem;
+    padding: 10px;
+    color: #212529;
+    transition: background-color 0.3s;
+}
+
+/* Hover */
+.nav-link:hover {
+    background-color: #0d6efd;
+    color: #ffffff;
+    border-radius: 6px;
+}
+
+/* Ícones */
+.nav-link i {
+    margin-right: 8px;
+}
+
+/* Conteúdo principal */
+.content {
+    margin-top: 80px;
+}
+
+/* Títulos */
+h1 {
+    margin-bottom: 20px;
+}
+
+/* Responsividade */
+@media (max-width: 576px) {
+    .content {
+        margin-top: 100px;
+    }
+}
